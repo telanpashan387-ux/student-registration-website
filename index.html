@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Registration</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="top-bar">
+    <span class="top-bar-brand">Student Portal</span>
+    <span class="top-bar-title">Student Registration</span>
+  </header>
+
+  <main class="page-wrapper">
+    <section class="registration-card" aria-labelledby="form-heading">
+      <div class="card-header">
+        <h1 id="form-heading">Student Registration</h1>
+        <p class="subtitle">Fill in your details to register</p>
+      </div>
+
+      <form id="studentRegistrationForm" novalidate>
+        <div class="form-group">
+          <label for="fullName">Full Name</label>
+          <input
+            type="text"
+            id="fullName"
+            name="fullName"
+            placeholder="Enter your full name"
+            required
+          />
+          <span class="error-message" id="fullNameError" role="alert"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="Enter your email"
+            required
+          />
+          <span class="error-message" id="emailError" role="alert"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="phone">Phone Number</label>
+          <input
+            type="tel"
+            id="phone"
+            name="phone"
+            placeholder="10-digit mobile number"
+            inputmode="numeric"
+            maxlength="10"
+            required
+          />
+          <span class="error-message" id="phoneError" role="alert"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="dob">Date of Birth</label>
+          <input
+            type="date"
+            id="dob"
+            name="dob"
+            required
+          />
+          <span class="error-message" id="dobError" role="alert"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="gender">Gender</label>
+          <select id="gender" name="gender" required>
+            <option value="" selected disabled>Select Gender</option>
+            <option value="Male">Male</option>
+            <option value="Female">Female</option>
+            <option value="Non-Binary">Non-Binary</option>
+            <option value="Prefer not to say">Prefer not to say</option>
+          </select>
+          <span class="error-message" id="genderError" role="alert"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="course">Course</label>
+          <select id="course" name="course" required>
+            <option value="" selected disabled>Select Course</option>
+            <option value="Computer Science & Engineering">Computer Science &amp; Engineering</option>
+            <option value="Information Technology">Information Technology</option>
+            <option value="Electronics & Communication">Electronics &amp; Communication</option>
+            <option value="Data Science & AI">Data Science &amp; AI</option>
+            <option value="Business Administration (BBA)">Business Administration (BBA)</option>
+            <option value="Commerce (B.Com)">Commerce (B.Com)</option>
+          </select>
+          <span class="error-message" id="courseError" role="alert"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="address">Address</label>
+          <textarea
+            id="address"
+            name="address"
+            rows="4"
+            placeholder="Enter your address"
+            required
+          ></textarea>
+          <span class="error-message" id="addressError" role="alert"></span>
+        </div>
+
+        <button type="submit" class="submit-btn">Submit Registration</button>
+
+        <div class="status-box" id="statusBox" aria-live="polite"></div>
+      </form>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
